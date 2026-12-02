@@ -109,7 +109,7 @@ export const experience = [
     version: 'v2.0',
     role: 'Full Stack Software Engineer',
     org: 'Help Infinite',
-    period: 'Sep 2026 – Present',
+    period: 'Sep 2026 – Nov 2026',
     current: true,
     notes: [
       'Architecting and shipping end-to-end client applications, owning delivery across responsive React frontends, robust Node.js APIs, and optimized PostgreSQL/Prisma schemas.',
@@ -119,7 +119,7 @@ export const experience = [
   },
   {
     version: 'v1.0',
-    role: 'Software Engineering Intern',
+    role: 'Web Development Intern',
     org: 'Suvrin Technologies',
     period: 'Apr 2026 – Sep 2026',
     notes: [
